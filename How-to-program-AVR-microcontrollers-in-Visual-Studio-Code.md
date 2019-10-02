@@ -9,7 +9,7 @@ How to setup Windows 10 machine for programming AVR microcontrollers.
 
 ![Windows 10 Path for MinGW](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/MinGWPath.png)
 
-## Install Arduino IDE 1.8.9
+## Install Arduino IDE 1.8.9 and update the Path environment variable.
 * Download [Arduino IDE 1.8.9](https://www.arduino.cc/download_handler.php?f=/arduino-1.8.9-windows.exe) - the open-source Arduino Software (IDE).
 
 ![Arduino IDE Path for Windows 10](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/ArduinoPath.png)
