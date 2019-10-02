@@ -1,7 +1,7 @@
 How to setup Windows 10 machine for programming AVR microcontrollers.
 
 ## Install MinGW
-* Download [MinGW](http://www.mingw.org/) and install at least these these packages.
+* Download [MinGW](http://www.mingw.org/) and install at least these these packages for using make.
 
 ![MingGW packages](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/MinGWPackages.png)
 
@@ -10,11 +10,11 @@ How to setup Windows 10 machine for programming AVR microcontrollers.
 ![Windows 10 Path for MinGW](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/MinGWPath.png)
 
 ## Install Arduino IDE 1.8.9
-* Download [Arduino IDE 1.8.9](https://www.arduino.cc/download_handler.php?f=/arduino-1.8.9-windows.exe) and update the Path environment variable.
+* Download [Arduino IDE 1.8.9](https://www.arduino.cc/download_handler.php?f=/arduino-1.8.9-windows.exe) and update the Path environment variable for using avr-gcc, avrdude and other tools.
 
 ![Arduino IDE Path for Windows 10](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/ArduinoPath.png)
 
 ## Install Visual Studio Code
-* Download [Visual Studio Code](https://code.visualstudio.com/) and the install C/C++ extension.
+* Download [Visual Studio Code](https://code.visualstudio.com/) and the install C/C++ extension for writing code.
 
 ![C/C++ extension](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/VSCodeCCPPExtension.png)
