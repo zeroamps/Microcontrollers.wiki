@@ -18,3 +18,6 @@ How to setup Windows 10 machine for programming AVR microcontrollers.
 * Download [Visual Studio Code](https://code.visualstudio.com/) and the install C/C++ extension for writing code.
 
 ![C/C++ extension](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/VSCodeCCPPExtension.png)
+
+## Test it 
+* Download one of [examples](https://github.com/chovanj/Microcontrollers) and then compile it and upload to your microcontrollers.
