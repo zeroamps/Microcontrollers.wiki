@@ -15,7 +15,7 @@ How to setup Windows 10 machine for programming AVR microcontrollers.
 ![Arduino IDE Path for Windows 10](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/ArduinoPath.png)
 
 ## Install Visual Studio Code
-* Download [Visual Studio Code](https://code.visualstudio.com/) and the install C/C++ extension for writing code.
+* Download [Visual Studio Code](https://code.visualstudio.com/) and install the C/C++ extension for writing code.
 
 ![C/C++ extension](https://github.com/chovanj/Microcontrollers/blob/master/Documents/Images/VSCodeCCPPExtension.png)
 
